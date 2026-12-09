@@ -1,7 +1,7 @@
 import {Select, Spinner} from '@sanity/ui'
 import {useEffect, useState} from 'react'
 import {SanityDocument, set, type StringInputProps, useFormValue, useWorkspace} from 'sanity'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 import {CustomLinkType, CustomLinkTypeOptions, LinkValue} from '../types'
 

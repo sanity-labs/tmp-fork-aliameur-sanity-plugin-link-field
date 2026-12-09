@@ -1,6 +1,10 @@
 import {Box, Flex, Stack, Text} from '@sanity/ui'
-import {type FieldMember, FormFieldValidationStatus, ObjectInputMember} from 'sanity'
-import styled from 'styled-components'
+import {type FieldMember} from 'sanity'
+import {
+  FormFieldValidationStatus,
+  ObjectInputMember,
+} from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy'
+import {styled} from 'styled-components'
 
 import {isCustomLink} from '../helpers/typeGuards'
 import {LinkInputProps} from '../types'
